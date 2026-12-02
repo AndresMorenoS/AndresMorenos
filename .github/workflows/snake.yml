@@ -27,6 +27,15 @@ jobs:
             dist/snake-dark.svg?color_snake=#B6FFB0&color_dots=#161b22,#0e3a40,#136a73,#1fa9b8,#29E6FF
 
 
+      - uses: actions/checkout@v5
+        with:
+          path: repo
+
+      - name: generate langs.svg
+        run: node repo/.github/scripts/langs.mjs ${{ github.repository_owner }} dist/langs.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: push snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

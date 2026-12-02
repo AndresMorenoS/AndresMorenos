@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-sotobosque.svg",
+  "backgroundColor": "#0B0C0F",
+  "foregroundColor": "#C9D6E6",
+  "strongColor": "#7EF0FF",
+  "weakColor": "#8D9AAD",
+  "radarColor": "#B6FFB0",
+  "growingAnimation": true,
+  "contribColors": ["#1A1D23", "#1F6B3A", "#3FA86A", "#7EE0CF", "#29E6FF"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repositorios",
+    "review": "Revisiones",
+    "pullreq": "Pull requests",
+    "issue": "Issues",
+    "contrib": "contribuciones"
+  }
+}
