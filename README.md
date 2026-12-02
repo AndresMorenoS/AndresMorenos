@@ -1,76 +1,47 @@
-<br clear="both">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Andrés Moreno · Data Analyst Jr. Datos que se iluminan cuando les preguntas. / Data that lights up when you ask it questions." />
+</p>
 
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/andres-felipe-moreno-dev/"><img src="https://img.shields.io/badge/LinkedIn-0B0C0F?style=for-the-badge&logo=linkedin&logoColor=7EF0FF" height="28" alt="LinkedIn" /></a>
+  <a href="mailto:afmoreno22@outlook.com"><img src="https://img.shields.io/badge/afmoreno22@outlook.com-0B0C0F?style=for-the-badge&logo=maildotru&logoColor=B6FFB0" height="28" alt="Email: afmoreno22@outlook.com" /></a>
+</p>
 
-###
+## Sobre mí · About me
 
-<br clear="both">
+Soy **Andrés Moreno**, estudiante de Ingeniería de Sistemas en Bogotá. Analizo datos con **Python, Pandas, SQL y Excel**, y estoy aprendiendo **machine learning** y a usar **agentes de IA** para analizar datos. Fuera de los datos me apasionan las redes y las matemáticas, que también enseño. Busco prácticas o mi primer rol como analista de datos.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=AndresMorenoS.AndresMorenoS&"  />
-</div>
+I'm **Andrés Moreno**, a Systems Engineering student in Bogotá. I analyse data with **Python, Pandas, SQL and Excel**, and I'm learning **machine learning** and how to use **AI agents** to analyse data. Beyond data, I'm passionate about networking and mathematics, which I also teach. I'm looking for an internship or my first data analyst role.
 
-###
+## Proyectos · Projects
 
-<div align="center">
-<a href="https://www.linkedin.com/in/andres-felipe-moreno-dev/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-</a>
+Cada proyecto responde una pregunta concreta. Los repositorios se enlazan aquí cuando se publican.
+<br><sub>Each project answers one concrete question. Repositories are linked here once they are published.</sub>
 
-  <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="microsoft-outlook logo"  />
-</div>
+| | Proyecto · Project | Pregunta · Question | Estado · Status |
+|:-:|---|---|---|
+| **E-01** | Cómo se mueve Bogotá · *How Bogotá moves* | ¿En qué horas y localidades se concentran los viajes? | 🟢 En curso · *In progress* |
+| **E-02** | Anomalías en tráfico de red · *Network traffic anomalies* | ¿Se distingue un ataque del tráfico normal solo con estadísticas de los flujos? | 🟢 En curso · *In progress* |
+| **E-03** | Modelo de punta a punta · *End-to-end model* | De datos crudos a una demo que cualquiera pueda probar. | ⚪ Semilla · *Next* |
+| **E-04** | Ventas de un e-commerce, con SQL y un agente de IA · *E-commerce sales, with SQL and an AI agent* | ¿Qué clientes vuelven a comprar? Y un agente que responde con SQL, medido contra respuestas conocidas. | ⚪ Semilla · *Next* |
 
-###
+## Habilidades · Skills
 
-<h1 align="center">Hey there I'am Andres👋</h1>
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Skills map. In use: Python, Pandas, NumPy, SQL, Excel, statistics, Git and GitHub, Java and C++, networking. Learning: Power BI, machine learning, LLMs and AI agents." />
+</p>
+<p align="center"><sub>Estrellas llenas: las uso · estrellas punteadas: las estoy aprendiendo.<br>Solid stars: I use them · dotted stars: I'm learning them.</sub></p>
 
-###
+## Actividad · Activity
 
-<h4 align="left">👩‍💻 About Me<br><br>I’m Andrés, a Systems Engineering student. I’m currently expanding my knowledge in the backend world with ONE and developing web development projects to strengthen my skills. I’m also interested in artificial intelligence and cybersecurity. 😊</h4>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AndresMorenoS&locale=es&background=0B0C0F&border=2A313D&stroke=2A313D&ring=7EF0FF&fire=B6FFB0&currStreakNum=F6F8FA&sideNums=F6F8FA&currStreakLabel=7EF0FF&sideLabels=A9B6C8&dates=8D9AAD&border_radius=20" height="190" alt="Racha de contribuciones / contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AndresMorenoS&layout=compact&langs_count=6&bg_color=0B0C0F&title_color=7EF0FF&text_color=C9D6E6&border_color=2A313D&border_radius=20&card_width=320&custom_title=Lenguajes%20%C2%B7%20Languages" height="190" alt="Lenguajes más usados / top languages" />
+</p>
 
-###
-
-<p align="left">- 🔭 I’m working as freelancer building webpages<br>- 📚 Backend and APIs with Django and Spring Boot.     <br>- ⚡ In my free time I play video games and teach Mathematics</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=AndresMorenoS&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AndresMorenoS&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="210" alt="languages graph"  />
-</div>
-
-###
-
-<img src="https://raw.githubusercontent.com/AndresMorenoS/AndresMorenoS/output/snake.svg" alt="Snake animation" />
-
-###
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AndresMorenoS/AndresMorenoS/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AndresMorenoS/AndresMorenoS/output/snake.svg" alt="Contribuciones animadas como una serpiente / contribution snake" />
+  </picture>
+</p>
